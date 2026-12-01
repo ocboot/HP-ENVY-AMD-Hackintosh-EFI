@@ -1,0 +1,36 @@
+{
+  "repo": "HP-ENVY-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "HP ENVY AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP ENVY AMD (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "hp",
+    "envy"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/HP/ENVY/x360 2-in-1 Laptop 15-ey0xxx",
+      "slug": "hp-envy-x360-2-in-1-laptop-15-efi",
+      "title_en": "HP ENVY x360 2-in-1 Laptop 15-ey0xxx",
+      "folder": "HP-ENVY-x360-2-in-1-Laptop-15-ey0xxx",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/HP/ENVY/x360 Convertible 13-ag0xxx",
+      "slug": "hp-envy-x360-convertible-13-efi",
+      "title_en": "HP ENVY x360 Convertible 13-ag0xxx AMD R-3-2300U",
+      "folder": "HP-ENVY-x360-Convertible-13-ag0xxx-AMD-R-3-2300U",
+      "version": "1.0.8"
+    }
+  ]
+}
