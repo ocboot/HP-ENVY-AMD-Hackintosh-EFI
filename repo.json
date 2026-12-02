@@ -4,7 +4,7 @@
   "platform": "AMD",
   "device_type": "Laptop",
   "display_name": "HP ENVY AMD",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP ENVY AMD (2 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for HP ENVY AMD Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
