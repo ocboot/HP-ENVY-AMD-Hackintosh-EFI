@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **HP ENVY x360 2-in-1 Laptop 15-ey0xxx** — [EFI Download](https://github.com/ocboot/HP-ENVY-AMD-Hackintosh-EFI/releases/download/latest/HP-ENVY-x360-2-in-1-Laptop-15-ey0xxx-EFI.7z) · [Details](https://ocboot.com/hp-envy-x360-2-in-1-laptop-15-efi/)
-- **HP ENVY x360 Convertible 13-ag0xxx AMD R-3-2300U** — [EFI Download](https://github.com/ocboot/HP-ENVY-AMD-Hackintosh-EFI/releases/download/latest/HP-ENVY-x360-Convertible-13-ag0xxx-AMD-R-3-2300U-EFI.7z) · [Details](https://ocboot.com/hp-envy-x360-convertible-13-efi/)
+- **HP ENVY x360 2-in-1 Laptop 15-ey0xxx** — [EFI Download](https://github.com/ocboot/HP-ENVY-AMD-Hackintosh-EFI/releases/download/latest/HP-ENVY-x360-2-in-1-Laptop-15-ey0xxx-EFI.7z) · [Details](https://ocboot.com/hp-envy-x360-2-in-1-laptop-15-hackintosh-efi/)
+- **HP ENVY x360 Convertible 13-ag0xxx AMD R-3-2300U** — [EFI Download](https://github.com/ocboot/HP-ENVY-AMD-Hackintosh-EFI/releases/download/latest/HP-ENVY-x360-Convertible-13-ag0xxx-AMD-R-3-2300U-EFI.7z) · [Details](https://ocboot.com/hp-envy-x360-convertible-13-hackintosh-efi/)
 
 ## Installation Guide
 
